@@ -637,7 +637,7 @@ const skyG = new T.Group(); scene.add(skyG); skyG.add(new T.Points(npGeo, npMat)
 const txMat = new T.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, depthTest: false, fog: false, toneMapped: false });
 const txPlane = new T.Mesh(new T.PlaneGeometry(1, 1), txMat); txPlane.visible = false; txPlane.renderOrder = 10; skyG.add(txPlane);
 const buildName = () => {
-  const lines = cam.aspect < .8 ? ['언제나 행복하세요', '메리크리스마스', 'by 은영씨'] : ['언제나 행복하세요', '메리크리스마스 by 은영씨'];
+  const lines = cam.aspect < .8 ? ['언제나 행복하세요', '메리크리스마스', 'by 윤은영'] : ['언제나 행복하세요', '메리크리스마스 by 윤은영'];
   const CW = 1024, LH = 150, CH = LH * lines.length, c = document.createElement('canvas'); c.width = CW; c.height = CH; const g = c.getContext('2d');
   g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
   lines.forEach((txt, i) => {
